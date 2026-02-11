@@ -72,7 +72,7 @@ graph TD
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/leave-request-hub.git
+   git clone https://github.com/tuanasish/leave-request-hub.git
    cd leave-request-hub/leave-request-app
    ```
 
